@@ -83,7 +83,7 @@ export default function Settings({ tasks, categories, settings, onUpdateSettings
     XLSX.utils.book_append_sheet(workbook, XLSX.utils.json_to_sheet(taskRows), 'Task Log');
     XLSX.utils.book_append_sheet(workbook, XLSX.utils.json_to_sheet(categoryRows), 'Categories');
     XLSX.utils.book_append_sheet(workbook, XLSX.utils.json_to_sheet(summaryRows), 'Summary');
-    XLSX.writeFile(workbook, `tasktrack-task-log-${new Date().toISOString().slice(0, 10)}.xlsx`);
+    XLSX.writeFile(workbook, `taskhive-task-log-${new Date().toISOString().slice(0, 10)}.xlsx`);
     setStatus('Excel task log exported.');
   }
 
@@ -146,7 +146,7 @@ export default function Settings({ tasks, categories, settings, onUpdateSettings
             </button>
           )}
         </Row>
-        <Row label="Sign out" description="Return to the TaskTrack login screen on this device.">
+        <Row label="Sign out" description="Return to the TaskHive login screen on this device.">
           <button onClick={onSignOut} className="focus-ring text-xs font-semibold px-3 py-1.5 rounded-xl border border-border hover:bg-surface-sunken transition-colors">
             Sign out
           </button>
@@ -240,7 +240,7 @@ export default function Settings({ tasks, categories, settings, onUpdateSettings
           <Zap size={17} className="text-white" strokeWidth={2.5} />
         </div>
         <div>
-          <p className="text-sm font-medium">TaskTrack 1.0.0</p>
+          <p className="text-sm font-medium">TaskHive 1.0.0</p>
           <p className="text-xs text-ink-muted mt-0.5">A calm, focused home for your tasks. Works fully offline.</p>
         </div>
       </section>

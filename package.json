@@ -1,9 +1,9 @@
 {
-  "name": "tasktrack",
-  "productName": "TaskTrack",
+  "name": "taskhive",
+  "productName": "TaskHive",
   "version": "1.0.0",
   "description": "A modern cross-platform todo list desktop app.",
-  "author": "TaskTrack",
+  "author": "TaskHive",
   "main": "electron/main.js",
   "private": true,
   "type": "commonjs",
@@ -40,7 +40,7 @@
   },
   "build": {
     "appId": "com.flowline.app",
-    "productName": "TaskTrack",
+    "productName": "TaskHive",
     "directories": {
       "output": "release",
       "buildResources": "build-resources"

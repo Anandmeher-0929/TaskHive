@@ -138,7 +138,7 @@ ipcMain.handle('notify:send', (_evt, { title, body }) => {
 // GitHub device flow keeps the OAuth client secret out of the desktop app.
 ipcMain.handle('github:start-login', async () => {
   if (!githubClientId) {
-    throw new Error('GitHub login is not configured. Set GITHUB_CLIENT_ID before starting TaskTrack.');
+    throw new Error('GitHub login is not configured. Set GITHUB_CLIENT_ID before starting TaskHive.');
   }
 
   const response = await fetch('https://github.com/login/device/code', {
@@ -163,7 +163,7 @@ ipcMain.handle('github:poll-login', async (_evt, { deviceCode }) => {
   if (!response.ok || !data.access_token) throw new Error(data.error_description || 'GitHub login failed.');
 
   const profileResponse = await fetch('https://api.github.com/user', {
-    headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${data.access_token}`, 'User-Agent': 'TaskTrack' }
+    headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${data.access_token}`, 'User-Agent': 'TaskHive' }
   });
   if (!profileResponse.ok) throw new Error('GitHub profile could not be loaded.');
   const profile = await profileResponse.json();

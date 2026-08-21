@@ -1,6 +1,6 @@
-# TaskTrack — a cross-platform Todo desktop app
+# TaskHive — a cross-platform Todo desktop app
 
-TaskTrack is a modern, offline-first task manager built with **Electron + React + Vite + Tailwind CSS**, packaged for **Windows, macOS, and Linux**.
+TaskHive is a modern, offline-first task manager built with **Electron + React + Vite + Tailwind CSS**, packaged for **Windows, macOS, and Linux**.
 
 ## Architecture
 
@@ -62,14 +62,14 @@ npm install
 npm run dev
 ```
 
-TaskTrack opens with a login/register screen. Local accounts work offline. To enable GitHub sign-in and show the GitHub account name in the greeting, create a GitHub OAuth App with **Device Flow** enabled, then set its client ID before starting the app:
+TaskHive opens with a login/register screen. Local accounts work offline. To enable GitHub sign-in and show the GitHub account name in the greeting, create a GitHub OAuth App with **Device Flow** enabled, then set its client ID before starting the app:
 
 ```powershell
 $env:GITHUB_CLIENT_ID = 'your-github-oauth-app-client-id'
 npm run dev
 ```
 
-Choose **Continue with GitHub** and finish the verification in your browser. TaskTrack stores only the public profile name and login; it does not store the OAuth token.
+Choose **Continue with GitHub** and finish the verification in your browser. TaskHive stores only the public profile name and login; it does not store the OAuth token.
 
 From **Settings → Data → Export Excel log**, download an `.xlsx` workbook containing the complete task log, category totals, and account summary.
 

@@ -27,7 +27,7 @@ export default function Sidebar({ view, onNavigate, counts, categories, activeCa
         <div className="w-8 h-8 rounded-lg bg-accent flex items-center justify-center shadow-soft">
           <Zap size={18} className="text-white" strokeWidth={2.5} />
         </div>
-        <span className="font-display font-bold text-lg tracking-tight">TaskTrack</span>
+        <span className="font-display font-bold text-lg tracking-tight">TaskHive</span>
       </div>
 
       <nav className="flex flex-col gap-1">

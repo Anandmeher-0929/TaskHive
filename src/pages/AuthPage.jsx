@@ -34,7 +34,7 @@ export default function AuthPage({ onLocalRegister, onLocalLogin }) {
           <div className="w-9 h-9 rounded-lg bg-accent flex items-center justify-center shadow-soft">
             <Zap size={20} className="text-white" strokeWidth={2.5} />
           </div>
-          <span className="font-display font-bold text-xl">TaskTrack</span>
+          <span className="font-display font-bold text-xl">TaskHive</span>
         </div>
 
         <section className="bg-surface-raised border border-border rounded-card p-6 md:p-8 shadow-raised">
@@ -50,7 +50,7 @@ export default function AuthPage({ onLocalRegister, onLocalLogin }) {
           </form>
 
           <p className="text-center text-sm text-ink-muted mt-6">
-            {mode === 'login' ? 'New to TaskTrack?' : 'Already have an account?'}{' '}
+            {mode === 'login' ? 'New to TaskHive?' : 'Already have an account?'}{' '}
             <button type="button" onClick={() => { setMode(mode === 'login' ? 'register' : 'login'); setError(''); }} className="text-accent font-semibold hover:underline">{mode === 'login' ? 'Create an account' : 'Sign in'}</button>
           </p>
         </section>

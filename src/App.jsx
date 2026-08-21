@@ -128,7 +128,7 @@ function AppShell() {
   if (!loaded) {
     return (
       <div className="h-screen w-screen flex items-center justify-center bg-surface text-ink-faint text-sm">
-        Loading TaskTrack…
+        Loading TaskHive…
       </div>
     );
   }
@@ -193,7 +193,7 @@ function AppShell() {
           {view === 'settings' && (
             <div className="mb-6 animate-fade-in">
               <h1 className="font-display text-2xl md:text-3xl font-bold tracking-tight">Settings</h1>
-              <p className="text-sm text-ink-muted mt-1">Configure TaskTrack to fit how you work.</p>
+              <p className="text-sm text-ink-muted mt-1">Configure TaskHive to fit how you work.</p>
             </div>
           )}
 
